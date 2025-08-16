@@ -1,0 +1,9 @@
+CREATE TABLE topico (
+    id SERIAL PRIMARY KEY,
+    titulo VARCHAR(100) NOT NULL,
+    mensaje VARCHAR(100) NOT NULL,
+    fechaDeCreacion TIMESTAMP WITHOUT TIME ZONE NOT NULL,
+    estatus VARCHAR(100) NOT NULL,
+    autor VARCHAR(100) NOT NULL,
+    curso VARCHAR(100) NOT NULL
+);
